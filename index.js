@@ -13,10 +13,10 @@ require("dotenv").config();
 const app = express();
 
 app.use(cors({
-  origin: ["http://localhost:3000"
-     "https://kindbridge-client.vercel.app"
-    
-   ],
+  origin: [
+    "http://localhost:3000",
+    "https://kindbridge-client.vercel.app"
+  ],
   credentials: true
 }));
 
