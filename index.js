@@ -1,13 +1,14 @@
 
 const express = require("express");
 const cors = require("cors");
-const dns = require("dns");
+
 const bcrypt = require("bcryptjs");
 const { MongoClient, ObjectId } = require("mongodb");
 const jwt = require("jsonwebtoken");
 require("dotenv").config();
 
-dns.setServers(["192.168.0.1"]);
+
+
 
 const app = express();
 
